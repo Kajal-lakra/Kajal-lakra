@@ -8,12 +8,12 @@
 
 ---
 
-### 🧭 About Me
+### 🧭 About Me:
 
 - 📍 **Location:** _Ranchi, Jharkhand_
 - 🎓 **Education:** _B.Tech in Computer Science and Engineering, Sarala Birla University_
 - 🔭 **Current Focus:** _Artificial Intelligence and Machine Learning / learning right now_
-<!--- 🌐 **Portfolio:** [your-portfolio-link.com](https://your-portfolio-link.com) -->
+-  🌐 **Portfolio:** [(https://portfolio-v2.lakrakajal1671.workers.dev/)](https://your-portfolio-link.co)
 - 📫 **Email:** lakrakajal1671@example.com
 
 ---
