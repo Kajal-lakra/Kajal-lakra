@@ -1,291 +1,476 @@
-<!-- ═══════════════════ HEADER · MIDNIGHT BLUE / OCEAN BLUE / AQUA ═══════════════════ --><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:081425,50:1859B5,100:38D9E6&height=260&section=header&text=Kajal%20Lakra&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Researcher%20%E2%80%A2%20Developer%20%E2%80%A2%20Builder&descSize=19&descAlignY=59"/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1000&color=54B8FF&center=true&vCenter=true&width=750&height=55&lines=Where+curiosity+meets+engineering.;Smart+India+Hackathon+2024+Winner;Creativity+Carnival+First+Prize+Winner;Artificial+Intelligence+%26+Applied+Research;Building+systems+that+make+a+difference." alt="Typing SVG"/>
+<!-- ==================== HEADER ==================== -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090B10,50:1A3029,100:BAFF39&height=250&section=header&text=Kajal%20Lakra&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Research%20%7C%20Software%20Engineering&descSize=16&descAlignY=58"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=BAFF39&center=true&vCenter=true&width=750&height=55&lines=Building+intelligent+systems+that+matter.;Smart+India+Hackathon+2024+Winner;AI%2FML+Developer+%7C+Researcher;Computer+Vision+%26+Deep+Learning;Turning+research+into+real-world+solutions." alt="Typing SVG"/>
+
+<br/>
+
 <a href="https://portfolio-v2.lakrakajal1671.workers.dev/">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-54B8FF?style=for-the-badge&logo=googlechrome&logoColor=081425"/>
+  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-BAFF39?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
 <a href="https://github.com/Kajal-lakra">
-  <img src="https://img.shields.io/badge/GITHUB-17365D?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Kajal-lakra&label=Profile%20Views&color=287CC5&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/Kajal-lakra?label=Followers&style=flat-square&color=54B8FF"/>
+<img src="https://komarev.com/ghpvc/?username=Kajal-lakra&label=Profile%20Views&color=BAFF39&style=flat-square"/>
+<img src="https://img.shields.io/github/followers/Kajal-lakra?label=Followers&style=flat-square&color=80E8DC"/>
+
+<br/><br/>
+
+<i>Research-driven thinking. Engineering-driven execution.</i>
+
+</div>
+
+---
+
+<!-- ==================== ABOUT ME ==================== -->
+
+## 01 / The Developer Behind the Code
+
+```python
+class KajalLakra:
+
+    def __init__(self):
+        self.name = "Kajal Lakra"
+        self.location = "Ranchi, Jharkhand, India"
+        self.role = "AI/ML Developer"
+
+        self.education = {
+            "degree": "B.Tech CSE - AI/ML",
+            "university": "Sarala Birla University",
+            "graduation": 2027
+        }
+
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Computer Vision",
+            "Software Engineering",
+            "Cybersecurity & OSINT",
+            "Applied Research"
+        ]
+
+        self.current_focus = [
+            "Voice Pathology Detection",
+            "Agentic AI Systems",
+            "Data Structures & Algorithms"
+        ]
+
+        self.achievement = "Smart India Hackathon 2024 Winner"
+
+    def mission(self):
+        return "Build intelligent systems that matter."
 
 
-<i>Curiosity is the beginning. Creation is the outcome.</i>
-</div><!-- ═══════════════════ ABOUT ═══════════════════ -->✦ 01. A Little About Me
-<img align="right" width="220" src="https://img.shields.io/badge/Graduating-2027-54B8FF?style=for-the-badge&logo=googlescholar&logoColor=white"/>I am Kajal Lakra, a final-year Computer Science and
-Engineering student specializing in Artificial Intelligence
-and Machine Learning at Sarala Birla University, Ranchi.
+developer = KajalLakra()
+```
 
-I enjoy exploring intelligent systems, experimenting with
+I am a final-year Computer Science and Engineering student
+specializing in Artificial Intelligence and Machine Learning.
+
+My interests extend beyond building applications. I enjoy
+understanding how intelligent systems work, experimenting with
 machine learning architectures, and transforming research
-ideas into practical software solutions.
-class Developer:
-    name = "Kajal Lakra"
-    location = "Ranchi, Jharkhand, India"
-    education = "B.Tech CSE (AI/ML)"
-    graduation = 2027
+concepts into practical software solutions.
 
-    interests = [
-        "Artificial Intelligence",
-        "Computer Vision",
-        "Deep Learning",
-        "Software Engineering",
-        "Cybersecurity & OSINT",
-        "Applied Research"
-    ]
+---
 
-    achievements = {
-        "Smart India Hackathon 2024": "Winner",
-        "Creativity Carnival": "First Prize"
-    }
+<!-- ==================== ACHIEVEMENTS ==================== -->
 
-    current_research = "Voice Pathology Detection"
+## 02 / Milestones
 
-    def philosophy(self):
-        return "Research. Experiment. Build. Improve."
-<!-- ═══════════════════ ACHIEVEMENTS ═══════════════════ -->✦ 02. Hall of Achievements
-<div align="center"><img src="https://img.shields.io/badge/SMART_INDIA_HACKATHON_2024-WINNER-8CEBFA?style=for-the-badge&logo=hackaday&logoColor=081425"/><img src="https://img.shields.io/badge/CREATIVITY_CARNIVAL-FIRST_PRIZE-38D9E6?style=for-the-badge&logo=awesomelists&logoColor=081425"/></div><table>
-<tr>
-<td width="50%" align="center" valign="top">🏆 Smart India Hackathon 2024
-WINNER
+<div align="center">
 
-National-Level Hackathon
+<img src="https://img.shields.io/badge/SMART_INDIA_HACKATHON_2024-WINNER-FFD700?style=for-the-badge&logo=hackaday&logoColor=black"/>
 
-IIT Jammu
-Project: SHIVA
+<br/><br/>
 
-An OSINT-based cybersecurity solution focused
-on identifying underground operators associated
-with Tor onion sites.
-</td>
-<td width="50%" align="center" valign="top">🥇 Creativity Carnival
-FIRST PRIZE
-
-University-Level Innovation Competition
-
-Sarala Birla University
-Project: SPARK
-
-Showcased an AI-powered placement preparation
-platform featuring video resume evaluation,
-multi-agent group discussions, and mock interviews.
-</td>
-</tr>
-</table>Other Achievements
-- Amazon ML Challenge 2026 — Team Leader.
-<!-- ═══════════════════ PROJECTS ═══════════════════ -->✦ 03. Selected Creations
-Projects that represent my journey from experimentation
-to practical engineering.
+</div>
 
 <table>
 <tr>
-<td width="50%" valign="top">🤖 SPARK
-Smart Placement Assessment & Recruitment Kit
+<td align="center" width="33%">
 
+### 🏆
 
+**SIH 2024**
 
-An intelligent placement preparation platform
-designed to improve students' recruitment readiness.
-- AI video resume evaluation
-- Multi-agent group discussion simulation
-- AI-powered mock interviews
-- Personalized performance feedback
-Explore Repository ↗
+National Hackathon Winner
+
 </td>
-<td width="50%" valign="top">🎁 SantaShield AI
-Intelligent Secret Santa Management
+<td align="center" width="33%">
 
+### 🔬
 
-A cloud-powered Secret Santa management system
-developed for Amazon Winter Hacks.
+**BIT Mesra & NIAMT**
+
+Research Experience
+
+</td>
+<td align="center" width="33%">
+
+### 🛡️
+
+**CID Ranchi**
+
+Cybersecurity Experience
+
+</td>
+</tr>
+</table>
+
+- **Smart India Hackathon 2024 Winner** — SHIVA, an OSINT-based
+  cybersecurity solution.
+- **Amazon ML Challenge 2026** — Team Leader.
+- **Research Internship at BIT Mesra** — Voice pathology detection.
+- **Research Internship at NIAMT Ranchi** — Wearable health
+  monitoring and machine learning.
+- **Cybersecurity Internship at CID Ranchi** — Cybercrime
+  analysis and digital investigation support.
+- **Cisco Virtual Internship** — Cybersecurity and networking.
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
+
+## 03 / Technical Ecosystem
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js&theme=dark"/>
+
+### Artificial Intelligence & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark"/>
+
+### Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,flask&theme=dark"/>
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark"/>
+
+### Cloud & Development Tools
+
+<img src="https://skillicons.dev/icons?i=aws,cloudflare,git,github,linux,vscode&theme=dark"/>
+
+### Embedded Systems
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark"/>
+
+<br/><br/>
+
+</div>
+
+---
+
+<!-- ==================== PROJECTS ==================== -->
+
+## 04 / Selected Engineering Projects
+
+<table>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### 🤖 SPARK
+
+**Smart Placement Assessment & Recruitment Kit**
+
+![AI](https://img.shields.io/badge/Agentic_AI-BAFF39?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-181717?style=flat-square&logo=flask)
+
+An intelligent placement preparation platform featuring:
+
+- AI-powered video resume evaluation
+- Multi-agent group discussion simulation
+- AI mock interviews
+- Personalized performance feedback
+
+[Explore Repository →](https://github.com/Kajal-lakra/SPARK)
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🎅 SantaShield AI
+
+**Intelligent Secret Santa System**
+
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
+![Serverless](https://img.shields.io/badge/Serverless-80E8DC?style=flat-square)
+
+A cloud-powered Secret Santa management platform.
+
 - Intelligent participant matching
 - Constraint-aware gift assignments
 - Assignment recovery
-- AWS Lambda and DynamoDB
+- AWS Lambda and DynamoDB integration
+
 </td>
-</tr><tr>
-<td width="50%" valign="top">👁️ Face Detection & Landmarks
 
+</tr>
 
-A custom deep learning system for face detection
-and facial landmark estimation.
-- WIDER FACE and WFLW datasets
-- Multi-scale facial detection
+<tr>
+
+<td width="50%" valign="top">
+
+### 👁️ Face Detection & Landmarks
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![CV](https://img.shields.io/badge/Computer_Vision-BAFF39?style=flat-square)
+
+A custom deep learning model for face detection and facial
+landmark estimation using WIDER FACE and WFLW datasets.
+
+- Multi-scale face detection
 - Facial landmark localization
-- Challenging lighting conditions
-Explore Repository ↗
+- Challenging lighting and orientation conditions
+
+[Explore Repository →](https://github.com/Hello1803/Custom-FPN-FaceDetector)
+
 </td>
-<td width="50%" valign="top">🔍 Face Recognition
 
+<td width="50%" valign="top">
 
-A deep learning-based facial recognition system
-using ResNet-18 and ArcFace.
-- Discriminative facial embeddings
+### 🔍 Face Recognition System
+
+![ResNet](https://img.shields.io/badge/ResNet--18-80E8DC?style=flat-square)
+![ArcFace](https://img.shields.io/badge/ArcFace-BAFF39?style=flat-square)
+
+A facial recognition system combining ResNet-18 and ArcFace
+for identity verification and discriminative facial embeddings.
+
+- Embedding-based recognition
 - Deep metric learning
-- Identity verification
 - Automated attendance applications
-Explore Repository ↗
+
+[Explore Repository →](https://github.com/Hello1803/ResNet18-Face-Recognition)
+
 </td>
-</tr><tr>
-<td width="50%" valign="top">🎙️ Voice Pathology Detection
 
+</tr>
 
-Research exploring the identification of voice
-disorders using acoustic features and intelligent
-classification systems.
+<tr>
+
+<td width="50%" valign="top">
+
+### 🎙️ Voice Pathology Detection
+
+![Research](https://img.shields.io/badge/Research-BAFF39?style=flat-square)
+![ML](https://img.shields.io/badge/Machine_Learning-80E8DC?style=flat-square)
+
+Research focused on detecting voice disorders using acoustic
+features and machine learning architectures.
+
 - Audio signal processing
-- Machine learning classification
-- Deep learning architectures
-- Cross-dataset evaluation
+- Deep learning classification
+- Clinical voice datasets
+- Cross-domain generalization
+
 </td>
-<td width="50%" valign="top">📡 RuralEye
 
+<td width="50%" valign="top">
 
-An offline-first surveillance concept designed
-for low-connectivity rural environments.
+### 📡 RuralEye
+
+![IoT](https://img.shields.io/badge/IoT-BAFF39?style=flat-square)
+![ESP32](https://img.shields.io/badge/ESP32--CAM-E7352C?style=flat-square)
+
+An offline-first surveillance concept designed for
+low-connectivity rural environments.
+
 - ESP32-CAM integration
 - Motion-triggered monitoring
 - Local storage
-- Solar-powered operation concept
+- Solar-powered operation
+
 </td>
-</tr><tr>
-<td width="50%" valign="top">🛡️ SHIVA
 
-
-An OSINT-based cybersecurity solution developed
-during Smart India Hackathon 2024.
-
-Focused on investigative technologies and
-identifying underground operators associated
-with Tor onion sites.
-</td>
-<td width="50%" valign="top">🖥️ Developer Portfolio
-
-
-A modern developer portfolio showcasing my
-projects, academic journey, research interests,
-and technical interests.
-
-Visit Live Portfolio ↗
-</td>
 </tr>
-</table><!-- ═══════════════════ SKILLS ═══════════════════ -->✦ 04. My Technical Universe
-<div align="center">Languages
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js&theme=dark"/>Artificial Intelligence & Machine Learning
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark"/>Frontend Development
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap&theme=dark"/>Backend & Databases
-<img src="https://skillicons.dev/icons?i=flask,mysql,sqlite&theme=dark"/>Cloud & Development Tools
-<img src="https://skillicons.dev/icons?i=aws,cloudflare,git,github,linux,vscode&theme=dark"/></div>
+
+</table>
+
+---
+
+<!-- ==================== RESEARCH ==================== -->
+
+## 05 / Inside My Research Lab
+
 <div align="center">
 
+![Research](https://img.shields.io/badge/CURRENT_FOCUS-VOICE_PATHOLOGY_DETECTION-BAFF39?style=for-the-badge)
 
+</div>
 
+My research explores how artificial intelligence and signal
+processing can support the identification of voice and speech
+disorders.
 
+| Research Area | Current Exploration |
+|:---|:---|
+| Acoustic Signal Processing | MFCC, GFCC, STFT and EMD |
+| Machine Learning | SVM, Random Forest and classification |
+| Deep Learning | CNN and Transformer-based architectures |
+| Healthcare AI | Voice-based disorder detection |
+| Domain Generalization | Cross-dataset model evaluation |
+| Computer Vision | Facial detection, recognition and landmarks |
 
+### Research Direction
 
-</div><!-- ═══════════════════ RESEARCH ═══════════════════ -->✦ 05. Inside My Research Lab
-<div align="center"><img src="https://img.shields.io/badge/CURRENT_RESEARCH-VOICE_PATHOLOGY_DETECTION-54B8FF?style=for-the-badge&logo=googlescholar&logoColor=081425"/></div>My research interests lie at the intersection of
-artificial intelligence, healthcare, and signal processing.
-
-Currently, I am exploring robust machine learning and
-deep learning approaches for voice disorder detection.
-Research Domain	Areas of Exploration
-Acoustic Signal Processing	MFCC, GFCC, STFT, EMD
-Machine Learning	SVM, Random Forest, Classification
-Deep Learning	CNNs, Vision Transformers
-Healthcare AI	Speech and voice disorder detection
-Domain Generalization	Cross-dataset model evaluation
-Computer Vision	Facial recognition and landmark estimation
-
-
-Research Workflow
-```mermaid
-flowchart LR
-    A[Voice Recordings] --> B[Preprocessing]
-    B --> C[Feature Representation]
-    C --> D[ML / DL Models]
-    D --> E[Classification]
-    E --> F[External Evaluation]
-
-    style A fill:#17365D,stroke:#54B8FF,color:#FFFFFF
-    style B fill:#17365D,stroke:#54B8FF,color:#FFFFFF
-    style C fill:#17365D,stroke:#54B8FF,color:#FFFFFF
-    style D fill:#1859B5,stroke:#38D9E6,color:#FFFFFF
-    style E fill:#17365D,stroke:#54B8FF,color:#FFFFFF
-    style F fill:#1859B5,stroke:#8CEBFA,color:#FFFFFF
+```text
+ Voice Recordings
+        │
+        ▼
+ Audio Preprocessing
+        │
+        ▼
+ Feature Representation
+        │
+        ▼
+ Machine Learning / Deep Learning
+        │
+        ▼
+ Pathology Classification
+        │
+        ▼
+ Cross-Dataset Evaluation
 ```
-<!-- ═══════════════════ GITHUB ANALYTICS ═══════════════════ -->✦ 06. My GitHub Journey
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kajal-lakra&show_icons=true&hide_border=true&bg_color=081425&title_color=54B8FF&icon_color=8CEBFA&text_color=EAF7FF&include_all_commits=true&rank_icon=github"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kajal-lakra&layout=compact&hide_border=true&bg_color=081425&title_color=54B8FF&text_color=EAF7FF&langs_count=8"/>
 
+---
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Kajal-lakra&hide_border=true&background=081425&ring=54B8FF&fire=8CEBFA&currStreakLabel=38D9E6&sideLabels=54B8FF&dates=A9C5DD&currStreakNum=FFFFFF&sideNums=FFFFFF"/></div>Contribution Activity — Daily X–Y Graph
-<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kajal-lakra&bg_color=081425&color=54B8FF&line=38D9E6&point=8CEBFA&area=false&hide_border=true&custom_title=Daily%20GitHub%20Contributions"/></div><!-- ═══════════════════ CURRENT FOCUS ═══════════════════ -->✦ 07. Currently Exploring
+<!-- ==================== EXPERIENCE ==================== -->
+
+## 06 / Experience
+
+| Organization | Role | Focus Area |
+|:---|:---|:---|
+| **BIT Mesra** | Research Intern | Voice pathology detection and deep learning |
+| **NIAMT Ranchi** | Research Intern | Wearable health monitoring and ML |
+| **CID Ranchi** | Cybersecurity Intern | Cybercrime analysis and investigation support |
+| **Cisco Networking Academy** | Virtual Intern | Cybersecurity and computer networking |
+
+---
+
+<!-- ==================== GITHUB STATS ==================== -->
+
+## 07 / GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kajal-lakra&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=BAFF39&icon_color=80E8DC&text_color=FFFFFF&include_all_commits=true&count_private=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kajal-lakra&layout=compact&hide_border=true&bg_color=0B0D10&title_color=BAFF39&text_color=FFFFFF&langs_count=8"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Kajal-lakra&hide_border=true&background=0B0D10&ring=BAFF39&fire=BAFF39&currStreakLabel=BAFF39&sideLabels=80E8DC&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+
+</div>
+
+### Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kajal-lakra&bg_color=0B0D10&color=BAFF39&line=80E8DC&point=FFFFFF&area=true&area_color=BAFF39&hide_border=true&custom_title=The%20Building%20Journey"/>
+
+</div>
+
+---
+
+<!-- ==================== CURRENT FOCUS ==================== -->
+
+## 08 / Currently Building & Learning
+
+```yaml
 research:
-  focus: Voice pathology detection
-  exploring:
-    - CNN and Transformer architectures
-    - Cross-domain generalization
-    - Robust healthcare AI systems
+  - Voice pathology detection
+  - Cross-domain deep learning
+  - CNN and Transformer architectures
 
-engineering:
-  focus: Intelligent software development
-  exploring:
-    - Agentic AI applications
-    - Computer vision systems
-    - Cloud-based applications
+development:
+  - Agentic AI applications
+  - Computer vision systems
+  - Intelligent software solutions
 
 learning:
   - Data structures and algorithms
   - System design
   - Advanced machine learning
-  - Software engineering practices
+  - Cloud computing
+```
 
-goal:
-  Build technology that solves meaningful problems.
-<!-- ═══════════════════ PORTFOLIO ═══════════════════ -->✦ 08. A World Beyond Repositories
-<div align="center">My Digital Space
-A place where my projects, research, achievements,
-and technical journey come together.
-<!--
-Upload your portfolio screenshot to:
-assets/portfolio-preview.png
+---
 
-Then remove this comment to display it.
+<!-- ==================== PORTFOLIO ==================== -->
+
+## 09 / Beyond GitHub
+
+<div align="center">
+
+### Building intelligent systems that matter.
+
+Explore my professional journey, selected projects,
+research experience, and technical skills through my
+personal developer portfolio.
 
 <a href="https://portfolio-v2.lakrakajal1671.workers.dev/">
-  <img src="assets/portfolio-preview.png" width="100%" alt="Kajal's Portfolio"/>
+  <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-BAFF39?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
+
+<!--
+Upload your portfolio screenshot to assets/portfolio-preview.png
+and remove this comment to display it.
+
+<a href="https://portfolio-v2.lakrakajal1671.workers.dev/">
+  <img src="assets/portfolio-preview.png" width="100%" alt="Portfolio Preview"/>
 </a>
 -->
+
+</div>
+
+---
+
+<!-- ==================== CONTACT ==================== -->
+
+## 10 / Let's Build Something Meaningful
+
+<div align="center">
+
+I am interested in opportunities involving
+**Artificial Intelligence, Machine Learning, Research,
+and Software Development.**
+
+<br/>
+
 <a href="https://portfolio-v2.lakrakajal1671.workers.dev/">
-  <img src="https://img.shields.io/badge/ENTER_MY_PORTFOLIO-54B8FF?style=for-the-badge&logo=googlechrome&logoColor=081425"/>
-</a>
-
-
-
-</div><!-- ═══════════════════ CONTACT ═══════════════════ -->✦ 09. Let's Connect
-<div align="center">Interested in research collaborations,
-AI/ML opportunities, software engineering,
-and meaningful technical projects.
-
-<a href="https://portfolio-v2.lakrakajal1671.workers.dev/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-54B8FF?style=for-the-badge&logo=googlechrome&logoColor=081425"/>
+  <img src="https://img.shields.io/badge/Portfolio-BAFF39?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
 <a href="https://github.com/Kajal-lakra">
-  <img src="https://img.shields.io/badge/GITHUB-17365D?style=for-the-badge&logo=github&logoColor=white"/>
-</a><!-- Add your actual LinkedIn profile and email here. -->
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
+<!-- Add your verified LinkedIn and email links here. -->
 
-<b>Kajal Lakra</b>
+<br/><br/>
 
-B.Tech CSE — Artificial Intelligence & Machine Learning
+> Learn continuously. Build intelligently. Create meaningful impact.
 
-Sarala Birla University, Ranchi | 2023–2027
+<br/>
 
-Research with purpose. Build with intention.
-<i>Curiosity is the beginning. Creation is the outcome.</i>
+**Designed with curiosity. Driven by research. Powered by code.**
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090B10,50:1A3029,100:BAFF39&height=140&section=footer"/>
 
-
-<sub>Designed with curiosity · Driven by research · Powered by code</sub>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:081425,50:1859B5,100:38D9E6&height=150&section=footer"/></div>
+</div>
