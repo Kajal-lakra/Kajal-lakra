@@ -463,7 +463,7 @@ and network simulation using Cisco Packet Tracer.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kajal-lakra&show_icons=true&hide_border=true&bg_color=100D1C&title_color=C4A7E7&icon_color=E6C39F&text_color=E9D5FF&include_all_commits=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kajal-lakra&show_icons=true&hide_border=true&bg_color=100D1C&title_color=C4A7E7&icon_color=E6C39F&text_color=E9D5FF<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kajal-lakra&show_icons=true&hide_border=true&bg_color=081425&title_color=54B8FF&icon_color=38D9E6&text_color=EAF7FF"/>&rank_icon=github"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kajal-lakra&layout=compact&hide_border=true&bg_color=100D1C&title_color=C4A7E7&text_color=E9D5FF&langs_count=8"/>
 
