@@ -477,7 +477,7 @@ and network simulation using Cisco Packet Tracer.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kajal-lakra&bg_color=100D1C&color=C4A7E7&line=E8BCC7&point=E6C39F&area=true&area_color=51366D&hide_border=true&custom_title=Every%20Commit%20Tells%20a%20Story"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Kajal-lakra&bg_color=081425&color=54B8FF&line=38D9E6&point=8CEBFA&area=true&hide_border=true&radius=10" alt="GitHub Contribution Graph"/>
 
 </div>
 
