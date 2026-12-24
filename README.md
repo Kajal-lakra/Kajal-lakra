@@ -342,7 +342,7 @@ and technical interests.
 
 <!-- ═══════════════════ RESEARCH ═══════════════════ -->
 
-## ✦ 05. Inside My Research Lab
+<!-- ## ✦ 05. Inside My Research Lab
 
 <div align="center">
 
@@ -383,7 +383,7 @@ flowchart LR
     style F fill:#51366D,stroke:#E6C39F,color:#FFFFFF
 ```
 
----
+--- -->
 
 <!-- ═══════════════════ EXPERIENCE ═══════════════════ -->
 
