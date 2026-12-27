@@ -1,3 +1,4 @@
+
 <!-- ═══════════════════ HEADER ═══════════════════ -->
 
 <div align="center">
@@ -11,6 +12,7 @@
 <a href="https://portfolio-v2.lakrakajal1671.workers.dev/">
   <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-C4A7E7?style=for-the-badge&logo=googlechrome&logoColor=100D1C"/>
 </a>
+
 <a href="https://github.com/Kajal-lakra">
   <img src="https://img.shields.io/badge/GITHUB-30223F?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
@@ -104,6 +106,7 @@ on identifying underground operators associated
 with Tor onion sites.
 
 </td>
+
 <td width="50%" align="center" valign="top">
 
 ### 🥇 Creativity Carnival
@@ -166,6 +169,7 @@ designed to improve students' recruitment readiness.
 **[Explore Repository ↗](https://github.com/Kajal-lakra/SPARK)**
 
 </td>
+
 <td width="50%" valign="top">
 
 ### 🎁 SantaShield AI
@@ -205,6 +209,7 @@ and facial landmark estimation.
 **[Explore Repository ↗](https://github.com/Hello1803/Custom-FPN-FaceDetector)**
 
 </td>
+
 <td width="50%" valign="top">
 
 ### 🔍 Face Recognition
@@ -243,6 +248,7 @@ classification systems.
 - Cross-dataset evaluation
 
 </td>
+
 <td width="50%" valign="top">
 
 ### 📡 RuralEye
@@ -277,6 +283,7 @@ identifying underground operators associated
 with Tor onion sites.
 
 </td>
+
 <td width="50%" valign="top">
 
 ### 🖥️ Developer Portfolio
@@ -342,7 +349,8 @@ and technical interests.
 
 <!-- ═══════════════════ RESEARCH ═══════════════════ -->
 
-<!-- ## ✦ 05. Inside My Research Lab
+<!--
+## ✦ 05. Inside My Research Lab
 
 <div align="center">
 
@@ -382,8 +390,7 @@ flowchart LR
     style E fill:#30223F,stroke:#C4A7E7,color:#FFFFFF
     style F fill:#51366D,stroke:#E6C39F,color:#FFFFFF
 ```
-
---- -->
+-->
 
 <!-- ═══════════════════ EXPERIENCE ═══════════════════ -->
 
@@ -565,6 +572,7 @@ and meaningful technical projects.
 <a href="https://portfolio-v2.lakrakajal1671.workers.dev/">
   <img src="https://img.shields.io/badge/PORTFOLIO-C4A7E7?style=for-the-badge&logo=googlechrome&logoColor=100D1C"/>
 </a>
+
 <a href="https://github.com/Kajal-lakra">
   <img src="https://img.shields.io/badge/GITHUB-30223F?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
