@@ -1,17 +1,19 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:100D1C,50:51366D,100:C4A7E7&height=230&section=header&text=Kajal%20Lakra&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Developer%20%7C%20Researcher&descSize=19&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:100D1C,50:51366D,100:C4A7E7&height=230&section=header&text=Kajal%20Lakra&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Researcher%20%7C%20Problem%20Solver&descSize=19&descAlignY=60"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1500&color=C4A7E7&center=true&vCenter=true&width=700&height=45&lines=Artificial+Intelligence+%26+Applied+Research;Smart+India+Hackathon+2024+Winner;Turning+Research+into+Real-world+Solutions." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1500&color=C4A7E7&center=true&vCenter=true&width=700&height=45&lines=Exploring+the+Possibilities+of+AI;Learning+Through+Experimentation;Building+Technology+with+Purpose." alt="Typing SVG"/>
 
 <br/>
 
-<a href="https://portfolio-v2.lakrakajal1671.workers.dev/">
-  <img src="https://img.shields.io/badge/Explore_My_Portfolio-C4A7E7?style=for-the-badge&logo=googlechrome&logoColor=100D1C"/>
-</a>
-<a href="https://github.com/Kajal-lakra">
-  <img src="https://img.shields.io/badge/GitHub-30223F?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Driven by curiosity, inspired by challenges, and passionate about building intelligent solutions.**
+
+<br/>
+
+![AI ML](https://img.shields.io/badge/AI_%26_ML_Enthusiast-C4A7E7?style=for-the-badge)
+![Developer](https://img.shields.io/badge/Software_Developer-51366D?style=for-the-badge)
+![Problem Solver](https://img.shields.io/badge/Problem_Solver-E8BCC7?style=for-the-badge&logoColor=100D1C)
+![Lifelong Learner](https://img.shields.io/badge/Lifelong_Learner-E6C39F?style=for-the-badge)
 
 </div>
 
@@ -19,11 +21,12 @@
 
 I'm **Kajal Lakra**, a final-year Computer Science and Engineering student specializing in **Artificial Intelligence & Machine Learning** at Sarala Birla University, Ranchi.
 
-My interests span intelligent systems, computer vision, software development and applied research, with a focus on transforming technical ideas into practical solutions.
+I enjoy understanding how technology works, experimenting with new ideas, and developing solutions to real-world problems. My interests span artificial intelligence, software engineering, computer vision and cybersecurity.
 
 - 🎓 B.Tech CSE (AI/ML) · 2023–2027
-- 🔬 Currently researching Voice Pathology Detection
-- 💻 Exploring Agentic AI, Computer Vision and Deep Learning
+- 💻 Exploring intelligent systems and software development
+- 🧠 Interested in Agentic AI, Computer Vision and Deep Learning
+- 🌱 Continuously learning, experimenting and improving
 - 📍 Ranchi, Jharkhand, India
 
 ## ✦ Achievements
@@ -80,7 +83,7 @@ An award-winning cybersecurity solution developed during Smart India Hackathon 2
 ![Research](https://img.shields.io/badge/Research-E8BCC7?style=flat-square)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-C4A7E7?style=flat-square)
 
-Research on voice disorder classification using acoustic signal processing, machine learning, deep learning and cross-dataset evaluation.
+Voice disorder classification using acoustic signal processing, machine learning, deep learning and cross-dataset evaluation.
 
 </td>
 <td width="50%" valign="top">
@@ -140,7 +143,7 @@ Offline-first rural surveillance concept featuring motion-triggered monitoring, 
 ![Web](https://img.shields.io/badge/Web_Development-C4A7E7?style=flat-square)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-E6C39F?style=flat-square)
 
-A personal digital space showcasing my projects, research, achievements and technical journey.
+A personal digital space showcasing my projects, achievements and technical journey.
 
 [Visit Portfolio ↗](https://portfolio-v2.lakrakajal1671.workers.dev/)
 
@@ -208,29 +211,6 @@ A personal digital space showcasing my projects, research, achievements and tech
 
 </div>
 
-## ✦ Research
-
-> Exploring the intersection of artificial intelligence, healthcare and acoustic signal processing.
-
-**Current Research:** Voice Pathology Detection
-
-| Domain | Areas of Exploration |
-| :--- | :--- |
-| Signal Processing | MFCC, GFCC, STFT, EMD |
-| Machine Learning | SVM, Random Forest |
-| Deep Learning | CNNs, Vision Transformers |
-| Healthcare AI | Voice disorder classification |
-| Model Evaluation | Cross-dataset generalization |
-
-## ✦ Experience
-
-| Organization | Role & Research Focus |
-| :--- | :--- |
-| 🔬 **BIT Mesra** | **Research Intern** <br/> Voice pathology detection, acoustic signal processing and ML/DL. |
-| 🧬 **NIAMT Ranchi** | **Research Intern** <br/> Real-time health detection using wearable technologies and machine learning. |
-| 🛡️ **CID Ranchi** | **Cybersecurity Intern** <br/> Cybercrime data analysis and digital investigation support. |
-| 🌐 **Cisco Networking Academy** | **Virtual Cybersecurity Intern** <br/> Cybersecurity, networking and Cisco Packet Tracer. |
-
 ## ✦ GitHub Activity
 
 <div align="center">
@@ -253,20 +233,17 @@ A personal digital space showcasing my projects, research, achievements and tech
 
 <div align="center">
 
-Open to research collaborations, AI/ML opportunities and meaningful software engineering projects.
+Open to collaborations, AI/ML opportunities and interesting software engineering projects.
 
 <br/>
 
 <a href="https://portfolio-v2.lakrakajal1671.workers.dev/">
-  <img src="https://img.shields.io/badge/Portfolio-C4A7E7?style=for-the-badge&logo=googlechrome&logoColor=100D1C"/>
-</a>
-<a href="https://github.com/Kajal-lakra">
-  <img src="https://img.shields.io/badge/GitHub-30223F?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Explore_My_Portfolio-C4A7E7?style=for-the-badge&logo=googlechrome&logoColor=100D1C"/>
 </a>
 
 <br/><br/>
 
-<i>Research with purpose. Build with intention.</i>
+**Curiosity fuels learning. Learning fuels creation.**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:100D1C,50:51366D,100:C4A7E7&height=100&section=footer"/>
 
