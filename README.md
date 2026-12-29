@@ -215,19 +215,24 @@ A personal digital space showcasing my projects, achievements and technical jour
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kajal-lakra&show_icons=true&hide_border=true&bg_color=100D1C&title_color=C4A7E7&icon_color=E6C39F&text_color=E9D5FF&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kajal-lakra&layout=compact&hide_border=true&bg_color=100D1C&title_color=C4A7E7&text_color=E9D5FF&langs_count=8"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kajal-lakra&theme=dracula" alt="Profile Summary"/>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Kajal-lakra&hide_border=true&background=100D1C&ring=C4A7E7&fire=E6C39F&currStreakLabel=E8BCC7&sideLabels=C4A7E7&dates=B6AEC6&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kajal-lakra&theme=dracula" alt="GitHub Stats"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kajal-lakra&theme=dracula" alt="Top Languages"/>
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Kajal-lakra&bg_color=100D1C&color=C4A7E7&line=9674BD&point=E6C39F&area=true&hide_border=true&radius=10"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=Kajal-lakra&hide_border=true&background=100D1C&ring=C4A7E7&fire=E6C39F&currStreakLabel=E8BCC7&sideLabels=C4A7E7&dates=B6AEC6&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kajal-lakra&bg_color=100D1C&color=C4A7E7&line=9674BD&point=E6C39F&area=true&hide_border=true&radius=10" alt="Contribution Graph"/>
 
 </div>
+
 
 ## ✦ Let's Connect
 
